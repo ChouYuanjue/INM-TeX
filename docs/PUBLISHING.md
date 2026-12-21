@@ -46,4 +46,4 @@ Each release includes checksums for the book and individual notes. Standalone PD
 
 [The reader’s contents](CONTENTS.md) lists chapters in the current PDF order. After an edition changes, run `python scripts/reader_contents.py` from the root with PyMuPDF installed. Page links use the 3D reader’s one-based PDF positions; the numbers printed in the index are the folios actually typeset in the book.
 
-The title plates reproduce the original square cover artwork. The diagram in the README reproduces Figure 40.1 from the printed edition with screen-adapted ink for light and dark backgrounds.
+The landing-page plate redraws the first diagram in [When Roots Walk Around Holes](../tex/notes/N-20261030.tex): one full loop around zero in the input plane and its half-loop lift in the square-root plane. The two SVGs share geometry and differ only in their ink colors. The [original cover plate](../cover-art.png) remains in the book.

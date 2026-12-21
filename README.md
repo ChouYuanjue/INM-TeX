@@ -1,55 +1,46 @@
-<h1>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/edition/title-dark.jpg">
-    <img src="docs/edition/title-light.jpg" width="100%" alt="Informal Notes on Mathematics, by Runnel Zhang">
-  </picture>
-</h1>
+# Informal Notes on Mathematics
 
-**[Read the book (PDF)](https://www.runnelzhang.com/notes/inm.pdf)** · **[Browse individual notes](https://www.runnelzhang.com/library/notes)** · **[Turn the pages in 3D](https://chouyuanjue.github.io/inm-3d-book/)**
+Runnel Zhang · English edition · [中文导读](README.zh-CN.md)
 
-English edition · 175 dated notes in 13 parts · 1,310 pages · [中文导读](README.zh-CN.md)
+**[Read the book (PDF)](https://www.runnelzhang.com/notes/inm.pdf)** · **[Find a note](https://www.runnelzhang.com/library/notes)** · **[Open the 3D book](https://chouyuanjue.github.io/inm-3d-book/)**
 
-One of Runnel Zhang’s early notebooks contains a table of dualities he could barely read. The first entry posed a good question: if all you keep of a space is its algebra of sets that are both open and closed, can you recover the points? For a Stone space the answer is yes. [The note](https://www.runnelzhang.com/notes/2021/N-20210721.pdf) begins with three points and a handful of yes-or-no questions.
-
-*Informal Notes on Mathematics* grew from school problems, seminar talks, correspondence, and calculations made in the margins of books. The collected edition is ordered by subject; the [archive](https://www.runnelzhang.com/library/notes) keeps the dates and lets you search by title, note ID, part, or section. Every entry there has its own PDF and TeX source. The [complete contents](docs/CONTENTS.md) give the order in which the notes appear in the book.
-
-## Open at a problem
-
-Toss a fair coin until you see **HHH**. Now start afresh and wait for **HTH**, or for **HHT**. Each word has probability ⅛ in any given block of three tosses. Their mean waiting times, in that order, are **14, 10, and 8**.
-
-Look at the ends of the words. HHH ends in two shorter copies of its own beginning, H and HH; HTH ends in one, H; HHT ends in none. Those overlaps contribute exactly the extra waits above eight: 2 + 4, 2, and 0. To track progress from toss to toss, only the longest suffix that still begins the target matters. Here is the diagram for HTH.
+Start with +1 as a square root of 1. Now let the input make one turn about zero and follow the root continuously. The input comes back to 1. The root ends up at −1.
 
 <p align="center">
-  <a href="https://chouyuanjue.github.io/inm-3d-book/#p=307">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/edition/prefix-automaton-dark.png">
-      <img src="docs/edition/prefix-automaton-light.png" width="430" alt="Prefix automaton for HTH: a head after H keeps the state H; a tail after HT returns to the empty state; a head after HT completes the word.">
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/edition/complex-lift-dark.svg">
+    <img src="docs/edition/complex-lift-light.svg" width="720" alt="A complete circle around zero on the left; on the right, the square root travels only halfway around its circle, from plus one to minus one.">
+  </picture>
 </p>
 
-*Figure 40.1, from [Waiting for a Pattern](https://www.runnelzhang.com/notes/2026/N-20261107.pdf).* [Open at the figure](https://chouyuanjue.github.io/inm-3d-book/#p=307) · [Read the TeX](tex/notes/N-20261107.tex)
+*One circuit in the input plane, half a circuit in the root plane.* Redrawn from [When Roots Walk Around Holes](https://www.runnelzhang.com/notes/2026/N-20261030.pdf). [Open at the original figure](https://chouyuanjue.github.io/inm-3d-book/#p=1175).
 
-## Two notes at a time
+A mathematical notebook in 175 dated pieces, gathered into thirteen parts. The notes often begin with a calculation, a picture, or a problem from school. Here a square root turns into a covering space; elsewhere the overlap in a string of coin tosses controls a waiting time, or a change of norm sends a neural-network update in a different direction. Begin anywhere.
 
-**A book title read two ways.** As a child, Zhang picked up Oxtoby’s *Measure and Category* expecting category theory. Oxtoby meant Baire category: a set of real numbers can be negligible in measure and still be large in the sense of Baire. [Almost Nowhere, Yet Everywhere](https://www.runnelzhang.com/notes/2026/N-20261020.pdf) builds such a set. [A Categorical Derivation of Lebesgue Integration](https://www.runnelzhang.com/notes/2026/N-20261119.pdf) follows Tom Leinster to the meeting the title seemed to promise: joining two functions on the two halves of an interval averages their integrals. What does that rule, together with the Banach-space structure, determine?
+## Reading the collection
 
-**How a size constraint chooses a direction.** In [From Tangent Lines to Convex Duality](https://www.runnelzhang.com/notes/2023/N-20230310.pdf), a tangent to a convex graph gives a bound valid *everywhere*. Young’s inequality appears as a conjugate-function calculation; Hölder’s follows after normalization. [How Should a Neural Network Take a Step?](https://www.runnelzhang.com/notes/2026/N-20261017.pdf) puts a related question to a matrix: given a gradient with diagonal entries 8 and 1, which update makes the greatest first-order decrease if its largest singular value may not exceed 1? The polar factor spends the available step differently from an ordinary gradient step. This is the way into Muon.
+The **[complete contents](docs/CONTENTS.md)** give the order of the 1,310-page volume. Each line leads to the individual PDF, the printed folio in the 3D book, and the TeX source. The **[dated archive](https://www.runnelzhang.com/library/notes)** lets you find a note by title, number, subject, or section heading. The 3D reader turns and opens the same book; use it to leaf through a part or to send someone straight to a figure.
 
-**What comes back from a loop?** Follow a square root continuously as its input goes once around zero. The input comes home; the chosen root returns with the opposite sign. [When Roots Walk Around Holes](https://www.runnelzhang.com/notes/2026/N-20261030.pdf) draws the two sheets and turns this exchange into a permutation. In [Twenty-Seven Lines on a Cubic Surface](https://www.runnelzhang.com/notes/2026/N-20261109.pdf), it is the *lines* that move. Blow up six points in general position in the projective plane: six exceptional curves, fifteen lines through pairs, and six conics through five points account for all twenty-seven. The closing section follows them as the surface travels around a loop.
+## Four places to begin
 
-[Browse all thirteen parts →](docs/CONTENTS.md)
+**Loops and the things they move.** [When Roots Walk Around Holes](https://www.runnelzhang.com/notes/2026/N-20261030.pdf) builds the covering from the two square roots and explains how a loop permutes them. In [Twenty-Seven Lines on a Cubic Surface](https://www.runnelzhang.com/notes/2026/N-20261109.pdf), the things that move are lines. Blow up six points in general position in the projective plane: six exceptional curves, fifteen lines through pairs, and six conics through five points give the count. The last section follows the lines as the surface moves around a loop.
 
-## How the edition came together
+**A fair coin that makes you wait.** The words HHH, HTH, and HHT each have probability ⅛ in a fixed block of three tosses. The average waits for their first occurrence are 14, 10, and 8. The difference is in which suffixes repeat a beginning: H and HH for HHH; only H for HTH; none for HHT. [Waiting for a Pattern](https://www.runnelzhang.com/notes/2026/N-20261107.pdf) uses that overlap to compute not just the mean but the entire distribution.
 
-The first notes were an excuse to practice LaTeX while learning set theory. Later came handwritten pages in Flexcil, annotations in books, and pieces from talks and correspondence, in Chinese, English, and occasionally Russian. The [earlier archive](https://github.com/ChouYuanjue/Informal_Notes_on_Mathematics) preserves that material. For the English edition, explanations were revised, gaps filled, and diagrams revisited. The subjects now sit together; the dates stayed on the chapters. [Read the preface](https://chouyuanjue.github.io/inm-3d-book/#p=5).
+**Two meanings of “category.”** Oxtoby’s *Measure and Category* is about Baire category: a set of reals can have measure zero and still be topologically large. [Almost Nowhere, Yet Everywhere](https://www.runnelzhang.com/notes/2026/N-20261020.pdf) constructs such a set. [A Categorical Derivation of Lebesgue Integration](https://www.runnelzhang.com/notes/2026/N-20261119.pdf) takes the other reading of the title seriously. Joining two functions on the halves of the unit interval averages their integrals. What does that rule, together with the Banach-space structure, determine?
 
-The book layout draws on Evan Chen’s [*An Infinitely Large Napkin*](https://web.evanchen.cc/napkin.html). The artwork on this page is the [original cover plate](cover-art.png). The [edition record](inm-release.json) identifies the compiled book and its individual notes; the [project page](https://www.runnelzhang.com/projects/inm-tex) and [3D reader source](https://github.com/ChouYuanjue/inm-3d-book) accompany it.
+**What counts as a small step?** [From Tangent Lines to Convex Duality](https://www.runnelzhang.com/notes/2023/N-20230310.pdf) starts with a supporting line and gets Young’s inequality by taking a conjugate, then Hölder’s by normalization. [How Should a Neural Network Take a Step?](https://www.runnelzhang.com/notes/2026/N-20261017.pdf) begins with a gradient whose diagonal is (8, 1): if the update’s largest singular value may not exceed 1, which direction gives the greatest first-order decrease? The answer leads to the polar decomposition and Muon.
+
+## The edition
+
+The first typed notes grew out of learning set theory. One contains a table of dualities that begins with a striking reversal: recover a Stone space from the algebra of its clopen sets. [That chapter](https://www.runnelzhang.com/notes/2021/N-20210721.pdf) starts with three points and asks how much you can learn from yes-or-no questions alone. The collection later took in handwritten pages, book annotations, talks and correspondence, in Chinese, English, and occasionally Russian.
+
+The [earlier archive](https://github.com/ChouYuanjue/Informal_Notes_on_Mathematics) preserves those forms. The English edition revisits explanations, proofs, and diagrams, bringing related subjects together without erasing the dates on individual chapters. Its layout draws on Evan Chen’s [*An Infinitely Large Napkin*](https://web.evanchen.cc/napkin.html). See the [preface](https://chouyuanjue.github.io/inm-3d-book/#p=5), the [project page](https://www.runnelzhang.com/projects/inm-tex), and the [edition record](inm-release.json).
 
 <details>
-<summary><strong>TeX sources, building, and corrections</strong></summary>
+<summary><strong>TeX, compiling, and corrections</strong></summary>
 
-The [book source](inm.tex) uses XeLaTeX; [the chapters](tex/notes) are named by note ID. In an issue or a proposed correction, the note ID and section heading identify the passage even when page numbers move. The [compiled PDF](inm.pdf) is tracked in this repository.
+The [main file](inm.tex) uses XeLaTeX, and [the individual chapters](tex/notes) are named by note ID. When proposing a correction, use the ID and the section heading so the passage can be found after the pages move.
 
 With XeLaTeX, Biber, and latexmk installed, build from the repository root:
 
@@ -57,6 +48,6 @@ With XeLaTeX, Biber, and latexmk installed, build from the repository root:
 latexmk -interaction=nonstopmode -halt-on-error
 ```
 
-See the [build and publication guide](docs/PUBLISHING.md) for the file layout, Windows prerequisites, and the workflow that synchronizes the book, note archive, and 3D reader.
+The [compiled PDF](inm.pdf) is kept in the repository. See the [build and publication guide](docs/PUBLISHING.md) for the source layout and how the online editions are synchronized.
 
 </details>

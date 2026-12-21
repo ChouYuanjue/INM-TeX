@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" fill="none" role="img">
+  <title>One turn lifts to half a turn</title>
+  <desc>A full counterclockwise circle in the input plane and an upper semicircle from one square root to the other.</desc>
+  <g stroke="#6e8195" stroke-width="1.5">
+    <path d="M92 125H328 M210 14V236 M392 125H628 M510 14V236"/>
+    <path d="M323 121l5 4-5 4 M206 19l4-5 4 5 M623 121l5 4-5 4 M506 19l4-5 4 5"/>
+    <path d="M128 120v10 M210 38v10 M210 202v10 M510 38v10 M510 202v10"/>
+    <path d="M592 125A82 82 0 0 1 428 125" stroke-dasharray="2 7" stroke-linecap="round"/>
+    <path d="M343 125H374 M367 120l7 5-7 5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#6e8195">
+    <circle cx="210" cy="125" r="3"/>
+    <circle cx="510" cy="125" r="3"/>
+  </g>
+  <g stroke="#adc6ea" stroke-width="4">
+    <circle cx="210" cy="125" r="82"/>
+    <circle cx="292" cy="125" r="6.2" fill="#0d1117"/>
+  </g>
+  <path d="M201 43l17-8-2 17z" fill="#adc6ea"/>
+  <g stroke="#f3a48b" stroke-width="4">
+    <path d="M592 125A82 82 0 0 0 428 125"/>
+    <circle cx="592" cy="125" r="6.2" fill="#0d1117"/>
+    <circle cx="428" cy="125" r="6.3" fill="#f3a48b"/>
+  </g>
+  <path d="M501 43l17-8-2 17z" fill="#f3a48b"/>
+</svg>
