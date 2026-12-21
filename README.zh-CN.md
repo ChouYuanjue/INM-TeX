@@ -58,7 +58,7 @@ Runnel Zhang · 175 篇笔记 · 13 部 · 1,310 页 · [English](README.md)
 
 ## 全书十三部
 
-各部像书架，不必依次读。[全书目录](docs/CONTENTS.md)按合订本顺序列出每篇，可直接打开单篇 PDF、3D 书对应页或 TeX。
+[全书目录](docs/CONTENTS.md)按合订本顺序列出每篇，可直接打开单篇 PDF、3D 书对应页或 TeX。
 
 | 分部 | 可以在这里遇见 |
 | --- | --- |
@@ -71,9 +71,9 @@ Runnel Zhang · 175 篇笔记 · 13 部 · 1,310 页 · [English](README.md)
 
 ## 日期、页码与英文合订本
 
-**两种顺序。** 印在书里的次序按主题排，[逐篇档案](https://www.runnelzhang.com/library/notes)按日期排，还能按标题、编号、主题或小节查找。档案中每篇都有 PDF 和 TeX。[3D 阅读器](https://chouyuanjue.github.io/inm-3d-book/)让你打开合订本，也能把书中的某一页分享给别人。例如 *When Roots Walk Around Holes* 的编号是 **N-20261030**，印刷页码是 **1135**，对应 [PDF 的第 1175 张](https://chouyuanjue.github.io/inm-3d-book/#p=1175)。引用或勘误时写下编号和小节名，更换版本之后也能定位。
+**两种顺序。** 全书按主题编排，[逐篇档案](https://www.runnelzhang.com/library/notes)按日期排列，可以按标题、编号、主题或小节检索，每篇都有 PDF 和 TeX。[3D 阅读器](https://chouyuanjue.github.io/inm-3d-book/)的链接按 PDF 张数定位：*When Roots Walk Around Holes* 的编号是 **N-20261030**，印刷页码 **1135**，对应 [PDF 第 1175 张](https://chouyuanjue.github.io/inm-3d-book/#p=1175)。引用或勘误时，请注明笔记编号和小节名。
 
-**从散页到合订本。** [自序](https://chouyuanjue.github.io/inm-3d-book/#p=5)开头是一张作者当年没怎么看懂的对偶表。最早用 TeX 记集合论，既是为了学数学，也是练排版。后来材料散进 Flexcil 手记、书页批注、讲座和通信，原文用过中文、英文，偶尔还有俄文。[旧档](https://github.com/ChouYuanjue/Informal_Notes_on_Mathematics)保留了这些早期形态；英文合订本重写过解释，扩展过压缩得太紧的推导，也重绘了一些图。全书版式借鉴 Evan Chen 的 [*An Infinitely Large Napkin*](https://web.evanchen.cc/napkin.html)，页首沿用书中的[原封面画](cover-art.png)。
+**从散页到合订本。** [自序](https://chouyuanjue.github.io/inm-3d-book/#p=5)从一张对偶表讲起。最早的集合论笔记兼作 LaTeX 练习；[旧档](https://github.com/ChouYuanjue/Informal_Notes_on_Mathematics)还保留手记、书页批注、讲座和通信，曾用中文、英文和俄文写成。英文合订本扩展推导、重绘插图，保留原笔记日期。版式借鉴 Evan Chen 的 [*An Infinitely Large Napkin*](https://web.evanchen.cc/napkin.html)，页首沿用书中的[原封面画](cover-art.png)。
 
 另见[版本清单](inm-release.json)和[项目页](https://www.runnelzhang.com/projects/inm-tex)。
 

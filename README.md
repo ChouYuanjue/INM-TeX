@@ -58,7 +58,7 @@ A gradient has diagonal entries 8 and 1. Under an operator-norm budget of 1, the
 
 ## The thirteen parts
 
-The parts are a shelf, not a prescribed order. The [full contents](docs/CONTENTS.md) list every dated chapter and link to its standalone PDF, folio in the 3D reader, and TeX.
+The [full contents](docs/CONTENTS.md) links each dated note to its PDF, folio in the 3D reader, and TeX.
 
 | Part of the book | A sense of the terrain |
 | --- | --- |
@@ -71,9 +71,9 @@ The parts are a shelf, not a prescribed order. The [full contents](docs/CONTENTS
 
 ## Dates, files, and the English edition
 
-**Two orders.** The book places related notes on the same shelf. The [dated archive](https://www.runnelzhang.com/library/notes) preserves their sequence in time and lets you search by title, note identifier, subject, and section heading. Each entry offers its own PDF and TeX. The [3D reader](https://chouyuanjue.github.io/inm-3d-book/) opens the bound book; its shareable links point to PDF leaves. For example, *When Roots Walk Around Holes* is **N-20261030**, begins on printed folio **1135**, and opens at [PDF leaf 1175](https://chouyuanjue.github.io/inm-3d-book/#p=1175). Use the note ID and section title when citing or reporting a passage: unlike pagination, they are independent of the surrounding chapters.
+**Two orders.** The book groups notes by subject. The [dated archive](https://www.runnelzhang.com/library/notes) is searchable by title, note ID, subject, and section, with PDF and TeX for each entry. In the [3D reader](https://chouyuanjue.github.io/inm-3d-book/), a link points to a PDF leaf: *When Roots Walk Around Holes* (**N-20261030**, printed folio **1135**) opens at [leaf 1175](https://chouyuanjue.github.io/inm-3d-book/#p=1175). Cite passages by note ID and section title.
 
-**From loose pages to a volume.** The [preface](https://chouyuanjue.github.io/inm-3d-book/#p=5) begins with a table of dualities that the author could barely read when he first saw it. Early notes on set theory were an excuse to practice LaTeX. The collection grew into handwritten Flexcil pages, margins of books, seminar notes, and correspondence, written in Chinese, English, and occasionally Russian. The [earlier archive](https://github.com/ChouYuanjue/Informal_Notes_on_Mathematics) preserves those forms. The English edition revisits arguments, expands compressed passages, and redraws diagrams without erasing the notes’ dates and origins. The layout draws on Evan Chen’s [*An Infinitely Large Napkin*](https://web.evanchen.cc/napkin.html); the header uses the book’s [original cover artwork](cover-art.png).
+**From loose pages to a volume.** The [preface](https://chouyuanjue.github.io/inm-3d-book/#p=5) opens with a table of dualities. Early set-theory notes doubled as LaTeX practice; the [earlier archive](https://github.com/ChouYuanjue/Informal_Notes_on_Mathematics) also preserves handwritten pages, marginalia, seminar notes, and correspondence in Chinese, English, and Russian. The English edition expands arguments and redraws diagrams while keeping the original dates. Its layout draws on Evan Chen’s [*An Infinitely Large Napkin*](https://web.evanchen.cc/napkin.html); the header uses the book’s [original cover artwork](cover-art.png).
 
 See the [edition record](inm-release.json) for the compiled edition and individual files, or the [project page](https://www.runnelzhang.com/projects/inm-tex) for the other reading formats.
 
